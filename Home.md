@@ -7,3 +7,6 @@ It should be rust-based console application.
 TBD
 
 # Architecture preview
+List of microservices:
+* Logging
+* 
